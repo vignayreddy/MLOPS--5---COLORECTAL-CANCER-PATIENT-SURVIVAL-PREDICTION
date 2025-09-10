@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/vigna/Desktop/MLOPS/Course1/MLOPS-5/mlruns/0/9ff0be936938460b88f1c56158770479/artifacts
+end_time: 1757496514428
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 9ff0be936938460b88f1c56158770479
+run_name: salty-gnu-888
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757496514208
+status: 3
+tags: []
+user_id: vigna
